@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/monella/
-  Source: https://github.com/8bsite/pizzeria-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monella — neighbourhood pizza on Example Street · Demo by Digital Motion</title>
 <meta name="description" content="Monella is the cheeky corner pizzeria on Example Street: dough rested for forty-eight hours, ninety seconds of fire, shared tables and always one more slice. Book a table or grab a slice.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Monella — neighbourhood pizza on Example Street">
 <meta property="og:description" content="Monella is the cheeky corner pizzeria on Example Street: dough rested for forty-eight hours, ninety seconds of fire, shared tables and always one more slice. Book a table or grab a slice.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/montaguslab/v17/6qLhKZIQtB_zv0xUaXRDWkY_HXsphdLRZF40vm_jzR2jhk_n3T6ACkA8FUP6HM8.woff2" as="font" type="font/woff2" crossorigin>
@@ -148,10 +141,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #ff3b21;
@@ -172,7 +165,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
   @font-face { font-family: "Bricolage Grotesque Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 51.6%; ascent-override: 180.1%; descent-override: 52.3%; line-gap-override: 0%; }
   @font-face { font-family: "Montagu Slab Fallback"; src: local("Georgia Bold"), local("Georgia-Bold"); font-weight: 550 1000; size-adjust: 97.1%; ascent-override: 100.9%; descent-override: 30.9%; line-gap-override: 0%; }
@@ -190,12 +183,12 @@
   .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-3); font-size: clamp(15px, 1.05vw, 17px); font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; font-stretch: 115%; }
 
@@ -255,12 +248,12 @@ textarea.m-field { min-height: 104px; resize: vertical; }
 .m-field:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
 }
 </style>
-<style data-8b-part="section:navigation">
+<style data-site-part="section:navigation">
 @layer sections {
   #navigation { position: fixed; inset: 0 0 auto; z-index: 50; pointer-events: none; }
   #navigation .nav__bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 18px var(--space-1); }
   #navigation .nav__bar > * { transition: transform .45s cubic-bezier(.3, .7, .2, 1); }
-  :root #navigation:where(#navigation[data-8b-hidden]) .nav__bar > * { transform: translateY(-130px); }
+  :root #navigation:where(#navigation[data-site-hidden]) .nav__bar > * { transform: translateY(-130px); }
   #navigation .nav__social { justify-self: start; pointer-events: auto; color: var(--color-2); border-color: transparent; }
   #navigation .nav__logo { pointer-events: auto; display: inline-flex; align-items: flex-start; gap: .1em; color: var(--color-2); text-decoration: none; font-family: var(--font-1); font-size: 34px; font-weight: 800; line-height: 1; text-transform: uppercase; font-stretch: 75%; letter-spacing: .01em; }
   #navigation .nav__logo .m-lift { color: var(--color-4); font-size: 11px; vertical-align: 0; margin-top: 2px; font-family: var(--font-3); font-weight: 700; font-stretch: 115%; letter-spacing: .06em; }
@@ -283,7 +276,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
     #navigation .nav__bar { padding: 14px var(--space-1); }
     #navigation .nav__logo { font-size: 28px; }
     #navigation .nav__menu { position: fixed; left: 50%; bottom: 18px; margin-left: -28px; }
-    :root #navigation:where(#navigation[data-8b-hidden]) .nav__menu { transform: none; }
+    :root #navigation:where(#navigation[data-site-hidden]) .nav__menu { transform: none; }
   }
 }
 @layer sections {
@@ -291,7 +284,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
 }
 @layer base { #navigation :where(#site-menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
   #opening { position: relative; z-index: 1; overflow-x: clip; }
   #opening .opening__first { position: relative; z-index: 1; min-height: 100svh; background: var(--color-1); color: var(--color-2); display: grid; grid-template-rows: 1fr auto; padding: 120px var(--space-1) clamp(110px, 16vh, 150px); }
@@ -344,7 +337,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   }
 }
 </style>
-<style data-8b-part="section:dough">
+<style data-site-part="section:dough">
 @layer sections {
   #dough { position: relative; z-index: 2; overflow-x: clip; background: var(--color-1); color: var(--color-4); padding: var(--space-2) var(--space-1); }
   #dough .m-wave { color: var(--color-1); }
@@ -371,7 +364,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   }
 }
 </style>
-<style data-8b-part="section:rule">
+<style data-site-part="section:rule">
 @layer sections {
   #rule { position: relative; z-index: 3; background: var(--color-1); color: var(--color-4); overflow: clip; }
   #rule .rule__stage { position: relative; display: grid; align-content: center; gap: clamp(28px, 5vh, 56px); min-height: 100svh; padding: var(--space-2) var(--space-1); }
@@ -404,7 +397,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   }
 }
 </style>
-<style data-8b-part="section:pies">
+<style data-site-part="section:pies">
 @layer sections {
   #pies { position: relative; z-index: 4; overflow-x: clip; background: var(--color-2); color: var(--color-3); padding: var(--space-2) var(--space-1); }
   #pies .m-wave { color: var(--color-2); }
@@ -427,7 +420,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   @media (max-width: 600px) { #pies .pies__list { grid-template-columns: minmax(0, 1fr); gap: 18px; } #pies .pie__photo { aspect-ratio: 1 / .86; } }
 }
 </style>
-<style data-8b-part="section:slices">
+<style data-site-part="section:slices">
 @layer sections {
   #slices { position: relative; z-index: 5; overflow-x: clip; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(40px, 8vw, 128px); align-items: center; background: var(--color-1); color: var(--color-4); padding: var(--space-2) var(--space-1); }
   #slices .m-wave { color: var(--color-1); }
@@ -448,7 +441,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   }
 }
 </style>
-<style data-8b-part="section:people">
+<style data-site-part="section:people">
 @layer sections {
   #people { position: relative; z-index: 6; overflow-x: clip; background: var(--color-2); color: var(--color-3); padding: var(--space-2) var(--space-1) calc(var(--space-2) * 1.15); }
   #people .m-wave { color: var(--color-2); }
@@ -468,7 +461,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   @media (max-width: 760px) { #people .people__head { grid-template-columns: minmax(0, 1fr); } #people .person__name { font-size: 30px; } }
 }
 </style>
-<style data-8b-part="section:nights">
+<style data-site-part="section:nights">
 @layer sections {
   #nights { position: relative; z-index: 7; overflow-x: clip; background: var(--color-1); color: var(--color-4); padding: var(--space-2) var(--space-1); }
   #nights .m-wave { color: var(--color-1); }
@@ -491,7 +484,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   }
 }
 </style>
-<style data-8b-part="section:corner">
+<style data-site-part="section:corner">
 @layer sections {
   #corner { position: relative; z-index: 8; overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(40px, 7vw, 120px); align-items: center; background: var(--color-2); color: var(--color-3); padding: var(--space-2) var(--space-1); }
   #corner .m-wave { color: var(--color-2); }
@@ -519,7 +512,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
   #faq { position: relative; z-index: 9; overflow-x: clip; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 7vw, 120px); align-items: start; background: var(--color-1); color: var(--color-4); padding: var(--space-2) var(--space-1); }
   #faq .m-wave { color: var(--color-1); }
@@ -541,7 +534,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   @media (max-width: 760px) { #faq { grid-template-columns: minmax(0, 1fr); } #faq .faq__a { padding-right: 0; } }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
   #contact { position: relative; z-index: 10; overflow-x: clip; display: grid; justify-items: center; background: var(--color-2); color: var(--color-3); padding: var(--space-2) var(--space-1) calc(var(--space-2) * 1.1); text-align: center; }
   #contact .m-wave { color: var(--color-2); }
@@ -566,7 +559,7 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   @media (max-width: 600px) { #contact .contact__form { grid-template-columns: minmax(0, 1fr); } #contact .contact__send { height: 220px; } #contact .contact__ring:nth-child(n+6) { --contact-ring: 210px; } }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
   #footer { position: relative; z-index: 11; overflow-x: clip; background: var(--color-1); color: var(--color-4); padding: var(--space-2) var(--space-1) 28px; }
   #footer .m-wave { color: var(--color-1); }
@@ -587,23 +580,23 @@ textarea.m-field { min-height: 104px; resize: vertical; }
   @media (max-width: 760px) { #footer .footer__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; } #footer .footer__col:last-child { grid-column: 1 / -1; } }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
-[data-8b-motion~="swell"] { view-timeline: --motion-swell block; view-timeline-inset: 0; animation-name: motion-swell-scale; animation-timeline: --motion-swell; animation-range: cover 0% cover 50vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
-[data-8b-motion~="tilt"] { view-timeline: --motion-tilt block; view-timeline-inset: 0; animation-name: motion-tilt-rotate; animation-timeline: --motion-tilt; animation-range: cover 0% cover calc(50% - 10vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; transform: none; }
-[data-8b-motion~="float"] { view-timeline: --motion-float block; view-timeline-inset: 0; animation-name: motion-float-translate; animation-timeline: --motion-float; animation-range: cover 0% cover calc(50% - 5vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-site-motion~="swell"] { view-timeline: --motion-swell block; view-timeline-inset: 0; animation-name: motion-swell-scale; animation-timeline: --motion-swell; animation-range: cover 0% cover 50vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-site-motion~="tilt"] { view-timeline: --motion-tilt block; view-timeline-inset: 0; animation-name: motion-tilt-rotate; animation-timeline: --motion-tilt; animation-range: cover 0% cover calc(50% - 10vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-site-motion~="float"] { view-timeline: --motion-float block; view-timeline-inset: 0; animation-name: motion-float-translate; animation-timeline: --motion-float; animation-range: cover 0% cover calc(50% - 5vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
 @keyframes motion-swell-scale { 0% { scale: 1 0.1; } 100% { scale: 1; } }
 @keyframes motion-tilt-rotate { 0% { rotate: -18deg; } }
 @keyframes motion-float-translate { 0% { translate: 0px min(16vh, 150px); } 100% { translate: 0px 0px; } }
-[data-8b-motion~="lift"] .m-lift, .m-lift[data-8b-motion~="lift"] { translate: 0 130%; rotate: -10deg; background-size: 0% .09em; transition-property: translate, rotate, background-size; transition-duration: .7s; transition-timing-function: linear(0 0%, 0.1302 2.5%, 0.2509 5%, 0.3626 7.5%, 0.4654 10%, 0.5598 12.5%, 0.646 15%, 0.7243 17.5%, 0.7952 20%, 0.8589 22.5%, 0.9156 25%, 0.9658 27.5%, 1.0098 30%, 1.0478 32.5%, 1.0803 35%, 1.1074 37.5%, 1.1296 40%, 1.1471 42.5%, 1.1603 45%, 1.1695 47.5%, 1.175 50%, 1.1771 52.5%, 1.1762 55%, 1.1725 57.5%, 1.1664 60%, 1.1582 62.5%, 1.1482 65%, 1.1368 67.5%, 1.1242 70%, 1.1108 72.5%, 1.0969 75%, 1.0828 77.5%, 1.0688 80%, 1.0553 82.5%, 1.0425 85%, 1.0309 87.5%, 1.0206 90%, 1.0121 92.5%, 1.0056 95%, 1.0014 97.5%, 1 100%), linear(0 0%, 0.1302 2.5%, 0.2509 5%, 0.3626 7.5%, 0.4654 10%, 0.5598 12.5%, 0.646 15%, 0.7243 17.5%, 0.7952 20%, 0.8589 22.5%, 0.9156 25%, 0.9658 27.5%, 1.0098 30%, 1.0478 32.5%, 1.0803 35%, 1.1074 37.5%, 1.1296 40%, 1.1471 42.5%, 1.1603 45%, 1.1695 47.5%, 1.175 50%, 1.1771 52.5%, 1.1762 55%, 1.1725 57.5%, 1.1664 60%, 1.1582 62.5%, 1.1482 65%, 1.1368 67.5%, 1.1242 70%, 1.1108 72.5%, 1.0969 75%, 1.0828 77.5%, 1.0688 80%, 1.0553 82.5%, 1.0425 85%, 1.0309 87.5%, 1.0206 90%, 1.0121 92.5%, 1.0056 95%, 1.0014 97.5%, 1 100%), cubic-bezier(0.3333, 1, 0.6667, 1); }
-[data-8b-motion~="lift"].is-in .m-lift, .m-lift[data-8b-motion~="lift"].is-in { translate: none; rotate: none; background-size: 100% .09em; }
-[data-8b-motion~="lift"] .m-lift { transition-delay: calc((sibling-index() - 1) * .14s); }
-[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+[data-site-motion~="lift"] .m-lift, .m-lift[data-site-motion~="lift"] { translate: 0 130%; rotate: -10deg; background-size: 0% .09em; transition-property: translate, rotate, background-size; transition-duration: .7s; transition-timing-function: linear(0 0%, 0.1302 2.5%, 0.2509 5%, 0.3626 7.5%, 0.4654 10%, 0.5598 12.5%, 0.646 15%, 0.7243 17.5%, 0.7952 20%, 0.8589 22.5%, 0.9156 25%, 0.9658 27.5%, 1.0098 30%, 1.0478 32.5%, 1.0803 35%, 1.1074 37.5%, 1.1296 40%, 1.1471 42.5%, 1.1603 45%, 1.1695 47.5%, 1.175 50%, 1.1771 52.5%, 1.1762 55%, 1.1725 57.5%, 1.1664 60%, 1.1582 62.5%, 1.1482 65%, 1.1368 67.5%, 1.1242 70%, 1.1108 72.5%, 1.0969 75%, 1.0828 77.5%, 1.0688 80%, 1.0553 82.5%, 1.0425 85%, 1.0309 87.5%, 1.0206 90%, 1.0121 92.5%, 1.0056 95%, 1.0014 97.5%, 1 100%), linear(0 0%, 0.1302 2.5%, 0.2509 5%, 0.3626 7.5%, 0.4654 10%, 0.5598 12.5%, 0.646 15%, 0.7243 17.5%, 0.7952 20%, 0.8589 22.5%, 0.9156 25%, 0.9658 27.5%, 1.0098 30%, 1.0478 32.5%, 1.0803 35%, 1.1074 37.5%, 1.1296 40%, 1.1471 42.5%, 1.1603 45%, 1.1695 47.5%, 1.175 50%, 1.1771 52.5%, 1.1762 55%, 1.1725 57.5%, 1.1664 60%, 1.1582 62.5%, 1.1482 65%, 1.1368 67.5%, 1.1242 70%, 1.1108 72.5%, 1.0969 75%, 1.0828 77.5%, 1.0688 80%, 1.0553 82.5%, 1.0425 85%, 1.0309 87.5%, 1.0206 90%, 1.0121 92.5%, 1.0056 95%, 1.0014 97.5%, 1 100%), cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-site-motion~="lift"].is-in .m-lift, .m-lift[data-site-motion~="lift"].is-in { translate: none; rotate: none; background-size: 100% .09em; }
+[data-site-motion~="lift"] .m-lift { transition-delay: calc((sibling-index() - 1) * .14s); }
+[data-site-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
     #opening .opening__line-in { animation: opening-rise .85s cubic-bezier(.2, .75, .2, 1) backwards; }
@@ -656,7 +649,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:dough" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:dough" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
     #dough .dough__track { height: calc(100svh + var(--dough-count, 5) * 58svh); }
@@ -695,7 +688,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:rule" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:rule" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
     #rule .rule__track { height: 320svh; }
@@ -769,7 +762,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:pies" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:pies" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --pies-xp { syntax: '<number>'; inherits: false; initial-value: 0; }
 @property --pies-yp { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
@@ -797,7 +790,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:people" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:people" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.8%, 0.4693 11%, 0.5482 13.3%, 0.621 15.6%, 0.6879 17.9%, 0.7491 20.2%, 0.8071 22.6%, 0.8594 25%, 0.908 27.5%, 0.951 30%, 0.9886 32.5%, 1.0223 35.1%, 1.0508 37.7%, 1.072 40%, 1.0896 42.3%, 1.1043 44.7%, 1.116 47.2%, 1.1242 49.7%, 1.1295 52.3%, 1.1316 54.9%, 1.1308 57.7%, 1.1233 62.4%, 1.1076 67.7%, 1.088 72.7%, 1.0377 84.3%, 1.017 90%, 1.0043 95.2%, 1.0011 97.6%, 1); }
@@ -809,7 +802,7 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 }
 }
 </style>
-<style data-8b-part="scene:corner" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:corner" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #corner .corner__mark { view-timeline: --corner-t1 block; view-timeline-inset: 0; }
@@ -825,7 +818,7 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 }
 }
 </style>
-<style data-8b-part="scene:contact" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:contact" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #contact .contact__send { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
@@ -848,7 +841,7 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 }
 }
 </style>
-<style data-8b-part="scene:footer" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:footer" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #footer { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
@@ -874,9 +867,9 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </head>
 <body>
 <!-- navigation: an Instagram round button, the name Monella pizza and a round menu button; a full-screen menu with six links, address, phone and email -->
-<header id="navigation" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="96px">
+<header id="navigation" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="96px">
   <div class="nav__bar">
-    <a data-8b-placeholder="social" class="m-round nav__social" href="https://instagram.com/" aria-label="Monella on Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a>
+    <a data-site-placeholder="social" class="m-round nav__social" href="https://instagram.com/" aria-label="Monella on Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a>
     <a class="nav__logo" href="#opening" aria-label="Monella, back to the top">Monella<span class="m-lift">pizza</span></a>
     <button class="m-round nav__menu" type="button" aria-label="Open the menu" popovertarget="site-menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 8h14M5 12h14M5 16h14"/></svg></button>
   </div>
@@ -894,15 +887,15 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
       <a class="m-text-2" href="#contact"><span>Book a table</span></a>
     </nav>
     <div class="nav__overlay-foot">
-      <a data-8b-placeholder="phone" class="m-text-4 m-link" href="tel:+442000000000">020 0000 0000</a>
-      <a data-8b-placeholder="email" class="m-text-4 m-link" href="mailto:ciao@monella.example">ciao@monella.example</a>
+      <a data-site-placeholder="phone" class="m-text-4 m-link" href="tel:+442000000000">020 0000 0000</a>
+      <a data-site-placeholder="email" class="m-text-4 m-link" href="mailto:ciao@monella.example">ciao@monella.example</a>
     </div>
   </div>
 </header>
 
 <main>
 <!-- opening: a red first screen with a two-part heading, a pill photo and rings, then a cream screen with a circular photo window and a first-person statement (animation: scene:opening) -->
-<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+<section id="opening" data-site-section="opening" aria-labelledby="opening-title">
   <div class="opening__first">
     <div class="opening__rings" aria-hidden="true">
       <span class="opening__ring"><i class="m-ring"></i></span>
@@ -939,20 +932,20 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
       <p class="m-text">Thin in the middle, puffed at the edge, eaten with hands. The neighbours have been squeezing round my tables for thirty years, and I like it loud.</p>
       <a class="m-btn" href="#people"><span class="m-btn__label">Meet my people</span></a>
     </div>
-    <span class="nav-ground nav-ground--bar" data-8b-motion="mark" style="top: -44px" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-8b-motion="mark" style="top: calc(100% - 44px)" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-8b-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-8b-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span>
+    <span class="nav-ground nav-ground--bar" data-site-motion="mark" style="top: -44px" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-site-motion="mark" style="top: calc(100% - 44px)" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-site-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-site-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span>
 </div>
 </section>
 
 <!-- dough: five steps of the dough held in one tilted frame, each next photo wiping up over the last as the step names light up (animation: scene:dough) -->
-<section id="dough" data-8b-section="dough" aria-labelledby="dough-title">
+<section id="dough" data-site-section="dough" aria-labelledby="dough-title">
   <div class="m-wave" aria-hidden="true"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
   <div class="dough__head">
-    <h2 class="m-text-2" id="dough-title" data-8b-motion="lift" data-8b-enter="82%">I take <span class="m-lift">my</span> time</h2>
+    <h2 class="m-text-2" id="dough-title" data-site-motion="lift" data-site-enter="82%">I take <span class="m-lift">my</span> time</h2>
     <p class="m-text">Every pie you eat here started two days before you sat down. Five steps, no shortcuts, the same since my first night on Example Street.</p>
   </div>
   <div class="dough__track">
     <div class="dough__stage">
-      <ol class="dough__steps" data-8b-items data-8b-fixed="5">
+      <ol class="dough__steps" data-site-items data-site-fixed="5">
         <li class="dough__step"><span class="dough__num m-text-4">Step 1</span><h3 class="dough__name m-text-2">Rest</h3><p class="dough__note m-text">Forty-eight hours in the cold. The dough does the work, I just wait.</p></li>
         <li class="dough__step"><span class="dough__num m-text-4">Step 2</span><h3 class="dough__name m-text-2">Knead</h3><p class="dough__note m-text">By hand, at seven in the morning, before the street wakes up.</p></li>
         <li class="dough__step"><span class="dough__num m-text-4">Step 3</span><h3 class="dough__name m-text-2">Stretch</h3><p class="dough__note m-text">Fingers from the middle out. A rolling pin never touches it.</p></li>
@@ -960,7 +953,7 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
         <li class="dough__step"><span class="dough__num m-text-4">Step 5</span><h3 class="dough__name m-text-2">Fire</h3><p class="dough__note m-text">Ninety seconds in the wood oven. Puffed, spotted, done.</p></li>
       </ol>
       <div class="dough__frame-wrap">
-        <div class="dough__frame" data-8b-items data-8b-fixed="5">
+        <div class="dough__frame" data-site-items data-site-fixed="5">
           <img class="dough__shot" src="https://images.unsplash.com/photo-1604745186348-f2ced902a93c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZG91Z2glMjBiYWxscyUyMHByb29maW5nfGVufDF8MXx8fDE3OTE0NDA4MDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Rows of dough balls resting on a floured tray" width="900" height="1350" loading="lazy">
           <img class="dough__shot" src="https://images.unsplash.com/photo-1652283321082-72bb2b601abd?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8cGl6emElMjBkb3VnaCUyMGhhbmRzfGVufDF8MXx8fDE3OTE0NDA4MDd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Hands kneading a ball of dough on a floured table" width="900" height="1350" loading="lazy">
           <img class="dough__shot" src="https://images.unsplash.com/photo-1626202380338-2369f39e30d4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8ZG91Z2glMjBiYWxscyUyMHByb29maW5nfGVufDF8MXx8fDE3OTE0NDA4MDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Hands stretching a round of dough above a red and white cloth" width="900" height="1350" loading="lazy">
@@ -973,7 +966,7 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </section>
 
 <!-- rule: the house rule: a huge slab line that enters at nearly three times its size and shrinks to fit, beside a pill photo (animation: scene:rule) -->
-<section id="rule" data-8b-section="rule" aria-labelledby="rule-title">
+<section id="rule" data-site-section="rule" aria-labelledby="rule-title">
   <div class="rule__track">
     <div class="rule__stage">
       <div class="rule__rings" aria-hidden="true">
@@ -993,13 +986,13 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </section>
 
 <!-- pies: four pies dealt out of a pile, each with a photo, a description, a tag and a price (animation: scene:pies) -->
-<section id="pies" data-8b-section="pies" data-ground="light" aria-labelledby="pies-title">
-  <div class="m-wave" aria-hidden="true" data-8b-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
+<section id="pies" data-site-section="pies" data-ground="light" aria-labelledby="pies-title">
+  <div class="m-wave" aria-hidden="true" data-site-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
   <div class="pies__head">
     <h2 class="m-text-2" id="pies-title">My pies</h2>
     <p class="m-text">Some days spicier, some days softer. The dough never changes. Four that never leave the menu, and a special on the board most nights.</p>
   </div>
-  <ul class="pies__list" data-8b-items data-8b-fixed="4">
+  <ul class="pies__list" data-site-items data-site-fixed="4">
     <li class="pie" style="--pies-li-pie-rotate-from: -15.6deg">
       <figure class="pie__photo"><img src="https://images.unsplash.com/photo-1680405620826-83b0f0f61b28?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8bWFyZ2hlcml0YSUyMHBpenphfGVufDF8MXx8fDE3OTE0NDA4NDV8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=520&amp;q=60" alt="A margherita with torn basil and grated cheese, seen from above" width="900" height="1350" loading="lazy"></figure>
       <div class="pie__body"><h3 class="pie__name m-text-2">The Monella</h3><p class="m-text">Tomato, fior di latte, basil and far too much olive oil. The one I'm named for.</p></div>
@@ -1022,22 +1015,22 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
     </li>
   </ul>
   <div class="pies__more">
-    <a data-8b-placeholder="phone" class="m-btn" href="tel:+442000000000"><span class="m-btn__label">Call to order</span></a>
+    <a data-site-placeholder="phone" class="m-btn" href="tel:+442000000000"><span class="m-btn__label">Call to order</span></a>
     <a class="m-text-4 m-link" href="#slices">Or grab a slice at the window</a>
   </div>
-  <span class="nav-ground nav-ground--bar" data-8b-motion="mark" style="top: -44px" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-8b-motion="mark" style="top: calc(100% - 44px)" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-8b-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-8b-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span>
+  <span class="nav-ground nav-ground--bar" data-site-motion="mark" style="top: -44px" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-site-motion="mark" style="top: calc(100% - 44px)" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-site-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-site-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span>
 </section>
 
 <!-- slices: a photo of trays and a price list for the slice window -->
-<section id="slices" data-8b-section="slices" aria-labelledby="slices-title">
-  <div class="m-wave" aria-hidden="true" data-8b-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
-  <span class="slices__ring m-ring" aria-hidden="true" data-8b-motion="float"></span>
-  <span class="slices__ring m-ring" aria-hidden="true" data-8b-motion="float"></span>
-  <div class="slices__photo m-pill" data-8b-motion="tilt"><img src="https://images.unsplash.com/photo-1638981367648-d4909c40ab16?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8cGl6emElMjBkb3VnaCUyMGhhbmRzfGVufDF8MXx8fDE3OTE0NDA4MDd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=400&amp;q=60" alt="Trays of pizza by the slice lined up on the counter" width="900" height="1350" loading="lazy"></div>
+<section id="slices" data-site-section="slices" aria-labelledby="slices-title">
+  <div class="m-wave" aria-hidden="true" data-site-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
+  <span class="slices__ring m-ring" aria-hidden="true" data-site-motion="float"></span>
+  <span class="slices__ring m-ring" aria-hidden="true" data-site-motion="float"></span>
+  <div class="slices__photo m-pill" data-site-motion="tilt"><img src="https://images.unsplash.com/photo-1638981367648-d4909c40ab16?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8cGl6emElMjBkb3VnaCUyMGhhbmRzfGVufDF8MXx8fDE3OTE0NDA4MDd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=400&amp;q=60" alt="Trays of pizza by the slice lined up on the counter" width="900" height="1350" loading="lazy"></div>
   <div class="slices__text">
-    <h2 class="m-text-2" id="slices-title" data-8b-motion="lift" data-8b-enter="82%">The <span class="m-lift">little</span> slice window</h2>
+    <h2 class="m-text-2" id="slices-title" data-site-motion="lift" data-site-enter="82%">The <span class="m-lift">little</span> slice window</h2>
     <p class="m-text">No table? No problem. The hatch on Example Street opens at eleven and closes when the last tray is gone. Slices are cut big, folded in paper, eaten on the kerb.</p>
-    <dl class="slices__menu" data-8b-items>
+    <dl class="slices__menu" data-site-items>
       <div class="slices__row"><dt class="m-text-4">Margherita</dt><dd class="m-badge">£3.50</dd></div>
       <div class="slices__row"><dt class="m-text-4">Pepperoni &amp; hot honey</dt><dd class="m-badge">£4</dd></div>
       <div class="slices__row"><dt class="m-text-4">Potato &amp; rosemary</dt><dd class="m-badge">£3.50</dd></div>
@@ -1048,13 +1041,13 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </section>
 
 <!-- people: four regulars as portraits with a short quote each (animation: scene:people) -->
-<section id="people" data-8b-section="people" data-ground="light" aria-labelledby="people-title">
-  <div class="m-wave" aria-hidden="true" data-8b-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
+<section id="people" data-site-section="people" data-ground="light" aria-labelledby="people-title">
+  <div class="m-wave" aria-hidden="true" data-site-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
   <div class="people__head">
     <h2 class="m-text-2" id="people-title">My people</h2>
-    <p class="people__say m-text-5" data-8b-motion="lift" data-8b-enter="82%">They come <span class="m-lift">for</span> the pizza. They stay <span class="m-lift">for</span> the gossip.</p>
+    <p class="people__say m-text-5" data-site-motion="lift" data-site-enter="82%">They come <span class="m-lift">for</span> the pizza. They stay <span class="m-lift">for</span> the gossip.</p>
   </div>
-  <ul class="people__list" data-8b-items>
+  <ul class="people__list" data-site-items>
     <li class="person" style="--people-li-person-translate-from-2: 22vh">
       <div class="person__photo"><span class="person__ring m-ring" aria-hidden="true"></span><img src="https://images.unsplash.com/photo-1703759354715-17fcbeea4b66?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8b2xkJTIwbWFuJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8MXx8fDE3OTE0NDA4Njd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=220&amp;q=60" alt="Sal, an older man in a green jumper, smiling by the harbour" width="900" height="1350" loading="lazy"></div>
       <h3 class="person__name m-text-2">Sal</h3>
@@ -1080,38 +1073,38 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
       <p class="m-text">“I know every buzzer on the block, and which ones tip in pizza crusts.”</p>
     </li>
   </ul>
-  <span class="nav-ground nav-ground--bar" data-8b-motion="mark" style="top: -44px" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-8b-motion="mark" style="top: calc(100% - 44px)" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-8b-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-8b-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span>
+  <span class="nav-ground nav-ground--bar" data-site-motion="mark" style="top: -44px" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-site-motion="mark" style="top: calc(100% - 44px)" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-site-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-site-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span>
 </section>
 
 <!-- nights: three weekly nights with a day, a time and a photo -->
-<section id="nights" data-8b-section="nights" aria-labelledby="nights-title">
-  <div class="m-wave" aria-hidden="true" data-8b-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
+<section id="nights" data-site-section="nights" aria-labelledby="nights-title">
+  <div class="m-wave" aria-hidden="true" data-site-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
   <div class="nights__head">
-    <h2 class="m-text-2" id="nights-title" data-8b-motion="lift" data-8b-enter="82%">Every <span class="m-lift">single</span> week</h2>
+    <h2 class="m-text-2" id="nights-title" data-site-motion="lift" data-site-enter="82%">Every <span class="m-lift">single</span> week</h2>
     <p class="m-text">Three nights when the room turns into something else. Come early, there are never enough chairs.</p>
   </div>
-  <ul class="nights__list" data-8b-items>
+  <ul class="nights__list" data-site-items>
     <li class="night">
       <p class="night__day m-text-3">Tue</p>
       <div class="night__text"><h3 class="night__title m-text-2">Dough school</h3><p class="m-text">Kids from six to twelve stretch, sauce and bake their own pie. Flour everywhere, parents on the bench.</p><p class="m-badge">4.30 pm</p></div>
-      <figure class="night__photo" data-8b-motion="float"><img src="https://images.unsplash.com/photo-1764226801347-caa55b91c449?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8a2lkcyUyMGNvb2tpbmclMjBjbGFzc3xlbnwxfDB8fHwxNzkxNDQwODcyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=560&amp;q=60" alt="A child covered in flour playing with dough" width="1200" height="800" loading="lazy"></figure>
+      <figure class="night__photo" data-site-motion="float"><img src="https://images.unsplash.com/photo-1764226801347-caa55b91c449?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8a2lkcyUyMGNvb2tpbmclMjBjbGFzc3xlbnwxfDB8fHwxNzkxNDQwODcyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=560&amp;q=60" alt="A child covered in flour playing with dough" width="1200" height="800" loading="lazy"></figure>
     </li>
     <li class="night">
       <p class="night__day m-text-3">Thu</p>
       <div class="night__text"><h3 class="night__title m-text-2">The long table</h3><p class="m-text">One table down the middle of the room, strangers sat together, pies passed from hand to hand.</p><p class="m-badge">7 pm</p></div>
-      <figure class="night__photo" data-8b-motion="float"><img src="https://images.unsplash.com/photo-1714978444570-729693fde1f3?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8ZnJpZW5kcyUyMGVhdGluZyUyMHBpenphfGVufDF8MHx8fDE3OTE0NDA4MTJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=620&amp;q=60" alt="Friends laughing round a table covered in pizza boxes" width="1200" height="675" loading="lazy"></figure>
+      <figure class="night__photo" data-site-motion="float"><img src="https://images.unsplash.com/photo-1714978444570-729693fde1f3?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8ZnJpZW5kcyUyMGVhdGluZyUyMHBpenphfGVufDF8MHx8fDE3OTE0NDA4MTJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=620&amp;q=60" alt="Friends laughing round a table covered in pizza boxes" width="1200" height="675" loading="lazy"></figure>
     </li>
     <li class="night">
       <p class="night__day m-text-3">Sun</p>
       <div class="night__text"><h3 class="night__title m-text-2">Quiz &amp; a pie</h3><p class="m-text">Six rounds, one pie per team. The winners choose next week's special and get to name it.</p><p class="m-badge">6 pm</p></div>
-      <figure class="night__photo" data-8b-motion="float"><img src="https://images.unsplash.com/photo-1622455331494-966b1b4eda44?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8ZnJpZW5kcyUyMGVhdGluZyUyMHBpenphfGVufDF8MHx8fDE3OTE0NDA4MTJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=560&amp;q=60" alt="Two friends sharing pizza and laughing on a sofa" width="1200" height="800" loading="lazy"></figure>
+      <figure class="night__photo" data-site-motion="float"><img src="https://images.unsplash.com/photo-1622455331494-966b1b4eda44?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8ZnJpZW5kcyUyMGVhdGluZyUyMHBpenphfGVufDF8MHx8fDE3OTE0NDA4MTJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=560&amp;q=60" alt="Two friends sharing pizza and laughing on a sofa" width="1200" height="800" loading="lazy"></figure>
     </li>
   </ul>
 </section>
 
 <!-- corner: a giant 14 circled by an ellipse that closes in, with a photo, the address, hours, directions and phone (animation: scene:corner) -->
-<section id="corner" data-8b-section="corner" data-ground="light" aria-labelledby="corner-title">
-  <div class="m-wave" aria-hidden="true" data-8b-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
+<section id="corner" data-site-section="corner" data-ground="light" aria-labelledby="corner-title">
+  <div class="m-wave" aria-hidden="true" data-site-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
   <div class="corner__mark">
     <div class="corner__photo"><div class="m-pill"><img src="https://images.unsplash.com/photo-1668614119151-6ded31ac8a55?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8cGl6emVyaWElMjBzdG9yZWZyb250JTIwbmlnaHR8ZW58MXwxfHx8MTc5MTQ0MDg3M3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=210&amp;q=60" alt="A red neon pizza sign glowing over the shop front at night" width="900" height="1350" loading="lazy"></div></div>
     <p class="corner__number m-text-3" aria-hidden="true">14</p>
@@ -1120,7 +1113,7 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
   <div class="corner__info">
     <h2 class="m-text-2" id="corner-title">Find me</h2>
     <p class="corner__address m-text-5">14 Example Street, on the corner <span class="m-lift">with</span> Lime Row</p>
-    <dl class="corner__hours" data-8b-items>
+    <dl class="corner__hours" data-site-items>
       <div><dt class="m-text-4">Monday</dt><dd class="m-text">Closed, the oven rests too</dd></div>
       <div><dt class="m-text-4">Tuesday to Thursday</dt><dd class="m-text">Noon to 10 pm</dd></div>
       <div><dt class="m-text-4">Friday and Saturday</dt><dd class="m-text">Noon to 11.30 pm</dd></div>
@@ -1128,21 +1121,21 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
       <div><dt class="m-text-4">Slice window</dt><dd class="m-text">From 11 am until the trays run out</dd></div>
     </dl>
     <div class="corner__actions">
-      <a data-8b-placeholder="map" class="m-btn" href="https://maps.google.com/?q=Example+Town"><span class="m-btn__label">Get directions</span></a>
-      <a data-8b-placeholder="phone" class="m-text-4 m-link" href="tel:+442000000000">020 0000 0000</a>
+      <a data-site-placeholder="map" class="m-btn" href="https://maps.google.com/?q=Example+Town"><span class="m-btn__label">Get directions</span></a>
+      <a data-site-placeholder="phone" class="m-text-4 m-link" href="tel:+442000000000">020 0000 0000</a>
     </div>
   </div>
-  <span class="nav-ground nav-ground--bar" data-8b-motion="mark" style="top: -44px" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-8b-motion="mark" style="top: calc(100% - 44px)" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-8b-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-8b-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span>
+  <span class="nav-ground nav-ground--bar" data-site-motion="mark" style="top: -44px" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-site-motion="mark" style="top: calc(100% - 44px)" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-site-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-site-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span>
 </section>
 
 <!-- faq: five questions as native <details> -->
-<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
-  <div class="m-wave" aria-hidden="true" data-8b-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
+<section id="faq" data-site-section="faq" aria-labelledby="faq-title">
+  <div class="m-wave" aria-hidden="true" data-site-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
   <div class="faq__head">
-    <h2 class="m-text-2" id="faq-title" data-8b-motion="lift" data-8b-enter="82%">Asked <span class="m-lift">at</span> the counter</h2>
+    <h2 class="m-text-2" id="faq-title" data-site-motion="lift" data-site-enter="82%">Asked <span class="m-lift">at</span> the counter</h2>
     <p class="m-text">The things the neighbours ask me most. Anything else, shout through the hatch.</p>
   </div>
-  <div class="faq__list" data-8b-items>
+  <div class="faq__list" data-site-items>
     <details><summary><span class="faq__q">Can I book for a big group?</span><span class="faq__icon" aria-hidden="true"></span></summary><p class="faq__a m-text">Up to twenty-four of you on the long table, any night but Thursday. Book through the form below or call the shop.</p></details>
     <details><summary><span class="faq__q">Is there anything gluten-free?</span><span class="faq__icon" aria-hidden="true"></span></summary><p class="faq__a m-text">Yes: a gluten-free base for any pie, baked on its own tray. Tell us about any allergy when you order.</p></details>
     <details><summary><span class="faq__q">Are dogs welcome?</span><span class="faq__icon" aria-hidden="true"></span></summary><p class="faq__a m-text">Very. Water bowl by the door, crusts by negotiation.</p></details>
@@ -1152,13 +1145,13 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </section>
 
 <!-- contact: a request form with a reason select and a round send button ringed by ripples (animation: scene:contact) -->
-<section id="contact" data-8b-section="contact" data-ground="light" aria-labelledby="contact-title">
-  <div class="m-wave" aria-hidden="true" data-8b-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
+<section id="contact" data-site-section="contact" data-ground="light" aria-labelledby="contact-title">
+  <div class="m-wave" aria-hidden="true" data-site-motion="swell"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
   <div class="contact__head">
-    <h2 class="m-text-2" id="contact-title" data-8b-motion="lift" data-8b-enter="82%">What brings <span class="m-lift">you</span> here?</h2>
+    <h2 class="m-text-2" id="contact-title" data-site-motion="lift" data-site-enter="82%">What brings <span class="m-lift">you</span> here?</h2>
     <p class="m-text">Tell me what you need and we'll sort it, love. We answer the same day, usually between two pies.</p>
   </div>
-  <form data-8b-placeholder="form" class="contact__form" action="#" method="post" data-sent="Thank you. We'll ring or write back today, between two pies." data-error="I need your name and a phone number or email to get back to you.">
+  <form data-site-placeholder="form" class="contact__form" action="#" method="post" data-sent="Thank you. We'll ring or write back today, between two pies." data-error="I need your name and a phone number or email to get back to you.">
     <div class="contact__field contact__field--wide">
       <label class="m-text-4" for="contact-reason">I'd like to</label>
       <select class="m-field" id="contact-reason" name="reason">
@@ -1179,12 +1172,12 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
     </div>
     <p class="contact__status m-text" role="status" aria-live="polite"></p>
   </form>
-  <span class="nav-ground nav-ground--bar" data-8b-motion="mark" style="top: -44px" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-8b-motion="mark" style="top: calc(100% - 44px)" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-8b-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-8b-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-8b-enter="0% toggle" aria-hidden="true" hidden></span>
+  <span class="nav-ground nav-ground--bar" data-site-motion="mark" style="top: -44px" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--bar-end" data-site-motion="mark" style="top: calc(100% - 44px)" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu" data-site-motion="mark" style="top: calc(0px - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span><span class="nav-ground nav-ground--menu-end" data-site-motion="mark" style="top: calc(100% - calc(46px + (100vh - 92px) * clamp(0, (761px - 100vw) / 1px, 1)))" data-site-enter="0% toggle" aria-hidden="true" hidden></span>
 </section>
 </main>
 
 <!-- footer: visit, hours, page links and contacts above a huge wordmark with a bar and rings (animation: scene:footer) -->
-<footer id="footer" data-8b-section="footer">
+<footer id="footer" data-site-section="footer">
   <div class="m-wave" aria-hidden="true"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60Q180 8 360 60T720 60T1080 60T1440 60T1800 60T2160 60T2520 60T2880 60V120H0Z"/></svg></div>
   <div class="footer__rings" aria-hidden="true"><span class="footer__ring m-ring"></span><span class="footer__ring m-ring"></span><span class="footer__ring m-ring"></span><span class="footer__ring m-ring"></span><span class="footer__ring m-ring"></span></div>
   <div class="footer__cols">
@@ -1208,9 +1201,9 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
     <div class="footer__col">
       <h2 class="footer__label m-text-4">Talk to me</h2>
       <ul class="footer__links">
-        <li><a data-8b-placeholder="phone" class="m-text-4 m-link" href="tel:+442000000000">020 0000 0000</a></li>
-        <li><a data-8b-placeholder="email" class="m-text-4 m-link" href="mailto:ciao@monella.example">ciao@monella.example</a></li>
-        <li><a data-8b-placeholder="social" class="m-text-4 m-link" href="https://instagram.com/">Instagram</a></li>
+        <li><a data-site-placeholder="phone" class="m-text-4 m-link" href="tel:+442000000000">020 0000 0000</a></li>
+        <li><a data-site-placeholder="email" class="m-text-4 m-link" href="mailto:ciao@monella.example">ciao@monella.example</a></li>
+        <li><a data-site-placeholder="social" class="m-text-4 m-link" href="https://instagram.com/">Instagram</a></li>
       </ul>
     </div>
   </div>
@@ -1219,18 +1212,18 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
     <span class="footer__bar" aria-hidden="true"></span>
   </div>
   <div class="footer__legal">
-    <p class="m-text-4">© 2026 Monella Pizza. The corner of Example Street since 1994. · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+    <p class="m-text-4">© 2026 Monella Pizza. The corner of Example Street since 1994.</p>
     <a class="m-text-4 m-link" href="#opening">Back to the top</a>
   </div>
 </footer>
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1245,17 +1238,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1273,15 +1266,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1321,8 +1314,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1334,11 +1327,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1385,22 +1378,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1411,10 +1404,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1423,14 +1416,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
